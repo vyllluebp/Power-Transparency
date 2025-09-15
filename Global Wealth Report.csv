@@ -1,0 +1,12 @@
+year,top10_sum_usd_b,source,rank1_usd_b,rank2_usd_b,rank3_usd_b,rank4_usd_b,rank5_usd_b,rank6_usd_b,rank7_usd_b,rank8_usd_b,rank9_usd_b,rank10_usd_b,global_wealth_usd_trn,source_global,top10_share_global_pct
+2000,275.2,areppim (Forbes 2000 top list),60.0,47.0,28.0,25.6,20.0,20.0,20.0,19.4,19.1,16.1,117.0,Credit Suisse Global Wealth Databook 2019 (2000 est.),0.2352136752136752
+2001,267.0,Wikipedia: The World's Billionaires — 2001,58.7,32.3,30.4,26.0,25.0,20.0,18.8,18.7,18.6,18.5,122.0,CS Global Wealth Databook 2019 (2001 est.),0.21885245901639344
+2004,255.0,Wikipedia: The World's Billionaires — 2004,46.6,42.9,23.0,21.5,21.0,20.0,20.0,20.0,20.0,20.0,144.0,CS Global Wealth Databook 2019 (2004 est.),0.17708333333333334
+2005,262.2,Wikipedia: The World's Billionaires — 2005,46.5,44.0,25.0,23.8,23.7,23.0,21.0,18.5,18.4,18.3,153.0,CS Global Wealth Databook 2019 (2005 est.),0.17137254901960783
+2010,342.2,Wikipedia: The World's Billionaires 2010,53.5,53.0,47.0,29.0,28.7,28.0,27.5,27.0,25.0,23.5,195.0,Credit Suisse Global Wealth Databook (2010),0.1754871794871795
+2015,556.0,Wikipedia: The World's Billionaires — 2015,79.2,77.1,72.7,64.5,54.3,42.9,42.9,41.7,40.6,40.1,250.1,Credit Suisse Global Wealth Report 2015,0.22231107556977214
+2020,686.4,Wikipedia: The World's Billionaires — 2020,113.0,98.0,76.0,67.5,59.0,55.1,54.7,54.6,54.4,54.1,418.3,Credit Suisse Global Wealth Databook 2021 (2020),0.16409275639493187
+2021,1153.0,Wikipedia: The World's Billionaires — 2021,177.0,151.0,150.0,124.0,97.0,96.0,93.0,91.5,89.0,84.5,463.6,Credit Suisse Global Wealth Report 2022 (2021),0.2487057808455565
+2022,1307.1,Wikipedia: The World's Billionaires — 2022,219.0,177.0,158.0,129.0,118.0,111.0,107.0,106.0,91.4,90.7,454.4,UBS Global Wealth Report 2023 (2022),0.28765404929577465
+2023,1173.6,Wikipedia: The World's Billionaires — 2023,211.0,180.0,114.0,107.0,106.0,104.0,94.5,93.0,83.4,80.7,459.0,UBS Global Wealth Report 2024 (2023),0.2556862745098039
+2024,1552.0,Wikipedia: The World's Billionaires — 2024,233.0,195.0,194.0,177.0,141.0,133.0,128.0,121.0,116.0,114.0,471.0,UBS Global Wealth Report 2025 (2024),0.3295116772823779
